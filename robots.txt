@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://eugoapps.github.io/giftli/sitemap.xml
+Sitemap: https://eugoapps.github.io/wraponce/sitemap.xml
